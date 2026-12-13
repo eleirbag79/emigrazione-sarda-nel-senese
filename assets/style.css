@@ -577,3 +577,5 @@ html:not(.js) .step{opacity:1;min-height:0}
 .hero .herobg figcaption:hover,.hero .herobg figcaption:focus-within,.phead.ov .herobg figcaption:hover,.phead.ov .herobg figcaption:focus-within{opacity:1;background:rgba(0,0,0,.6)}
 .photo figcaption span,.photo figcaption span a{font-size:11.5px;color:#8a8a8a}
 @media(max-width:700px){.hero .herobg figcaption,.phead.ov .herobg figcaption{bottom:6px;right:8px;max-width:calc(100% - 16px);font-size:10.5px}.hero .herobg figcaption span,.hero .herobg figcaption span a,.phead.ov .herobg figcaption span,.phead.ov .herobg figcaption span a{font-size:10.5px}.hero .herotext{padding-bottom:72px}.phead.ov .wrap{padding-bottom:96px}}
+/* v13 occhiello della home leggibile sulle colline */
+.hero h1 .kick{color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.7),0 0 14px rgba(0,0,0,.45)}
