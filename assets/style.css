@@ -571,3 +571,9 @@ html:not(.js) .step{opacity:1;min-height:0}
 .steps h3{margin:0 0 .3em}
 .steps p{margin:0}
 .vh{margin-top:28px}
+/* v12 didascalie in basso e piu discrete (si leggono bene al passaggio del mouse) */
+.hero .herobg figcaption,.phead.ov .herobg figcaption{top:auto;bottom:10px;right:12px;left:auto;max-width:min(40em,55%);padding:2px 8px;border-radius:6px;background:rgba(0,0,0,.32);color:#fff;font-size:11px;line-height:1.4;text-align:right;text-shadow:none;opacity:.6;transition:opacity .2s,background .2s}
+.hero .herobg figcaption span,.hero .herobg figcaption span a,.phead.ov .herobg figcaption span,.phead.ov .herobg figcaption span a{font-size:11px;color:#eee}
+.hero .herobg figcaption:hover,.hero .herobg figcaption:focus-within,.phead.ov .herobg figcaption:hover,.phead.ov .herobg figcaption:focus-within{opacity:1;background:rgba(0,0,0,.6)}
+.photo figcaption span,.photo figcaption span a{font-size:11.5px;color:#8a8a8a}
+@media(max-width:700px){.hero .herobg figcaption,.phead.ov .herobg figcaption{bottom:6px;right:8px;max-width:calc(100% - 16px);font-size:10.5px}.hero .herobg figcaption span,.hero .herobg figcaption span a,.phead.ov .herobg figcaption span,.phead.ov .herobg figcaption span a{font-size:10.5px}.hero .herotext{padding-bottom:72px}.phead.ov .wrap{padding-bottom:96px}}
