@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://eleirbag79.github.io/emigrazione-sarda-nel-senese/sitemap.xml
+Sitemap: https://sardinelsenese.it/sitemap.xml
