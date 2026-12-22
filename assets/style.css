@@ -579,3 +579,21 @@ html:not(.js) .step{opacity:1;min-height:0}
 @media(max-width:700px){.hero .herobg figcaption,.phead.ov .herobg figcaption{bottom:6px;right:8px;max-width:calc(100% - 16px);font-size:10.5px}.hero .herobg figcaption span,.hero .herobg figcaption span a,.phead.ov .herobg figcaption span,.phead.ov .herobg figcaption span a{font-size:10.5px}.hero .herotext{padding-bottom:72px}.phead.ov .wrap{padding-bottom:96px}}
 /* v13 occhiello della home leggibile sulle colline */
 .hero h1 .kick{color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.7),0 0 14px rgba(0,0,0,.45)}
+
+/* v14 invito «Racconta la tua storia» in evidenza: menu, apertura e riquadro della home */
+.nav .r a{padding-inline:16px;background:var(--red);color:#fff;font-weight:700;border-radius:999px;border:0;margin-top:2px;white-space:nowrap}
+.nav .r a:hover{background:var(--blue)}
+.nav .r+.s{margin-left:-12px}
+@media(min-width:1181px){.nav{column-gap:16px}.nav .r+.s{margin-left:-8px}}
+@media(min-width:1181px) and (max-width:1439px){.nav .r a span{display:none}}
+@media(min-width:1181px) and (max-width:1279px){.nav{column-gap:12px}.nav a{font-size:15px}.nav .r a,.nav .s a{padding-inline:13px}.nav .r+.s{margin-left:-5px}}
+@media(max-width:1180px){.nav .r{order:-1}.nav .r a{display:inline-block;margin:10px 0 6px}.nav .r+.s{margin-left:0}}
+.hero .btn.tell{background:var(--red);border-color:var(--red);color:#fff}
+.hero .btn.tell:hover{background:var(--yellow);border-color:var(--yellow);color:#000}
+.tellus{background:var(--blue);color:#fff;padding-block:clamp(48px,6vw,90px)}
+.tellus .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 64px;align-items:center}
+.tellus h2{font-size:clamp(34px,4.6vw,64px);margin:0}
+.tellus p{font-size:clamp(18px,1.5vw,21px);line-height:1.5;margin:0 0 24px}
+.tellus .btn{background:#fff;border-color:#fff;color:#000}
+.tellus .btn:hover{background:var(--yellow);border-color:var(--yellow)}
+@media(max-width:800px){.tellus .wrap{grid-template-columns:minmax(0,1fr)}}
