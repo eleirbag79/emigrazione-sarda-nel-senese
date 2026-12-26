@@ -518,6 +518,9 @@ html:not(.js) .step{opacity:1;min-height:0}
 .map .leg text.sm{font-size:11px;fill:var(--soft)}
 .comuni{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(19em,100%),1fr));gap:22px 28px;margin-top:20px}
 .com{border-top:4px solid var(--ink);padding-top:10px}
+.com .photo{margin:0 0 14px}
+.com .photo img{aspect-ratio:3/2}
+.com .photo figcaption{font-size:13px;padding-top:6px}
 .com h3{margin:0 0 .3em}
 .com .note{margin:0 0 .5em}
 .cnum{list-style:none;padding:0;margin:.2em 0 .6em;display:flex;flex-wrap:wrap;gap:4px 18px}
